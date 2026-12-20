@@ -1,16 +1,19 @@
-## Hi there 👋
+<h1 align="center">Joshua Jackson</h1>
 
-<!--
-**BitStreamDream/BitStreamDream** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <em>Network Administrator</em>
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <a href="https://www.linkedin.com/in/joshua-jackson-it" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-David--Saulsberry-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+  </a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+> **About Me**
+
+Hey, my name is David Saulsberry. I hold the CompTIA Security+, Microsoft Identity and Access Administrator (SC-300), and SailPoint Identity Security Leader certifications.
+
+I have hands-on experience with Microsoft Entra ID (Azure AD), Active Directory...
