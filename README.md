@@ -13,11 +13,11 @@
 ---
 
 > **About Me**
+I'm a Network Administrator with a strong passion for cybersecurity. I enjoy learning, experimenting, and sharing knowledge. Whether that's through building projects, teaching, or creating Youtube tutorials. 
 
-Hey, my name is Joshua Jackson I hold the CompTIA Security+, Microsoft Identity and Access Administrator (SC-300), and SailPoint Identity Security Leader certifications.
+This portfolio is to document hands-on network projects that reflect learning journey.
 
-I have hands-on experience with Microsoft Entra ID (Azure AD), Active Directory...
-
+My projects emphasize technical implementation, troubleshooting, and In-depth analyses of various technologies.
 
 ## Technical Skills
 
