@@ -41,5 +41,7 @@ I have hands-on experience with Microsoft Entra ID (Azure AD), Active Directory.
 ![Network+](https://img.shields.io/badge/CompTIA Network+-0078D4?style=flat-square&logo=microsoft&logoColor=white)
 [![View Certificate](https://img.shields.io/badge/View_Certificate-lightgrey?style=flat-square)](https://www.credly.com/badges/c5f09bda-d661-4fd9-b51c-9a0f9c2c5c07/public_url)
 
+![SailPoint](https://img.shields.io/badge/SailPoint_Identity_Security_Leader-5E17EB?style=flat-square&logo=sailpoint&logoColor=white)
+[![View Certificate](https://img.shields.io/badge/View_Certificate-lightgrey?style=flat-square)](https://www.credly.com/badges/97ac62e3-7dbe-43ad-998a-1f0d66bf9f83/linked_in_profile)
 
 
